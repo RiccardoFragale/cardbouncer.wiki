@@ -2,4 +2,4 @@
 
 The class diagram is as follows:
 
-![alt text](.\images\ClassDiagram.png "Logo Title Text 1")
+![Class Diagram image.](./images/ClassDiagram.png "Class diagram")
